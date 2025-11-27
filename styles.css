@@ -1,0 +1,144 @@
+
+@font-face {
+    font-family: "outfit";
+    src: url(./assets/fonts/outfit/Outfit-VariableFont_wght.ttf);
+    font-weight: 100 900;
+}
+
+@font-face {
+    font-family: "young-serif";
+    src: url(./assets/fonts/young-serif/YoungSerif-Regular.ttf);
+    font-weight: 100 900;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+
+body {
+    background-color: #f3e6d8ff;
+    padding: 200px 0;
+    color: #5f574eff;
+    font-family: "outfit";
+    font-size: 16px;
+}
+
+strong {
+    font-weight: 600;
+}
+
+
+/* *************** */
+/* general styles  */
+/* *************** */
+
+.bold--400 {
+    font-weight: 400;
+}
+.bold--600 {
+    font-weight: 600;
+}
+.bold--700 {
+    font-weight: 700;
+}
+
+.margin-bottom-md {
+    margin-bottom: 16px;
+}
+
+.divider {
+    height: 1px;
+    margin: 12px 0;
+    background-color: #5f574eff;
+}
+
+.heading-secondary {
+    font-size: 30;
+    font-weight: 600;
+    color: #854632ff;
+    font-family: "young-serif";
+}
+
+.container {
+    width: 700px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 11px;
+    margin: 0 auto;
+}
+
+
+/* ******** */
+/* HEADING */
+/* ******** */
+
+.header-img {
+    width: 100%;
+    border-radius: 11px;
+}
+
+.header-heading {
+    font-family: "young-serif";
+    font-size: 40px;
+    color: #302d2cff;
+}
+
+.preparation-time {
+    background-color: #fff5faff;
+    padding: 25px;
+    border-radius: 11px;
+}
+
+.preparation-time-p {
+    color: #7b284fff;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.preparation-time-list {
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+li {
+    color: #7b284fff;
+}
+
+.li-content {
+    color: #5f574eff;
+    margin-left: 20px;
+}
+
+.ingredients-list,
+.instructions-list {
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.instructions-list .li-content {
+    line-height: 1.5;
+}
+
+.table-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.table-row span:first-child {
+    padding-left: 20px
+}
+
+.table-row span:nth-child(2) {
+    padding-left: 20px;
+    color: #854632ff;
+    font-weight: 600;
+}
+
